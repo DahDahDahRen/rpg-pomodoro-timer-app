@@ -1,0 +1,105 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap");
+
+:root {
+  --ff-space: "Space Grotesk", sans-serif;
+
+  /* Color */
+
+  /* Primary Color */
+  --primary-color: #ff6347;
+
+  /* Secondary Color */
+  --secondary-color: #71717a;
+  --secondary-color-one: #3f3f46;
+
+  /* Accent Color */
+  --accent-color: #ffedd5;
+
+  /* White Color */
+  --color-white: #ffffff;
+  --color-white-one: #fdfcfb;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--ff-space);
+  background-color: var(--color-white);
+}
+
+ul {
+  list-style: none;
+}
+
+/* navigation component */
+.nav-container {
+  padding: 0 24px;
+
+  /* background */
+  background-color: var(--color-white);
+  backdrop-filter: blur(12px);
+
+  /* shadow */
+  box-shadow: 0 1px 2px 0 rgba(0 0 0 / 2%);
+
+  border-bottom: 1px solid var(--accent-color);
+}
+
+.nav-content-container {
+  height: 64px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo {
+  font-family: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--primary-color);
+}
+
+.exp-container {
+  width: 480px;
+}
+
+.exp-user-stat-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.exp-user-status {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 100%;
+  letter-spacing: 1.2px;
+  color: var(--primary-color);
+}
+
+.exp-user-counter {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 100%;
+  letter-spacing: 0px;
+  color: var(--secondary-color);
+}
+
+.exp-progress-bar {
+  height: 8px;
+  margin-top: 4px;
+  background-color: var(--primary-color);
+  border-radius: 20px;
+}
+
+.user-control-list {
+  display: flex;
+  gap: 16px;
+  width: 90px;
+  height: 32px;
+}
